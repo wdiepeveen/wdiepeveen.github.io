@@ -2,7 +2,7 @@
 title: "Riemannian Geometry for Efficient Analysis of Protein Dynamics Data"
 date: 2024-08-01 00:01:00 +0800
 selected: true
-themes: [ddrg, apps]
+themes: [ddrg,rrl,apps]
 pub: "Proceedings of the National Academy of Sciences"
 pub_date: "2024"
 abstract: >-
